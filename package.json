@@ -1,0 +1,21 @@
+{
+  "name": "api-empresas",
+  "version": "1.0.0",
+  "description": "API REST para gerenciar empresas, departamentos, cargos, funcionários, projetos e tarefas",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "mongoose": "^7.0.0",
+    "yup": "^1.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.0"
+  }
+}
